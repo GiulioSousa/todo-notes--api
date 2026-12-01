@@ -29,7 +29,7 @@ EnvironmentFile=/etc/todonotes/todonotes.env
 #   -Xss512k              pilha menor por thread do Tomcat
 ExecStart=/usr/lib/jvm/java-25-openjdk-amd64/bin/java \
     -Xms64m -Xmx256m \
-    -XX:+UseSerialGC \
+    -XX:+UseSerialGC -XX:+UseCompactObjectHeaders -XX:TieredStopAtLevel=1 \
     -XX:MaxMetaspaceSize=160m \
     -XX:ReservedCodeCacheSize=64m \
     -Xss512k \
