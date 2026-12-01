@@ -22,7 +22,7 @@ com linha de versão própria. Na máquina de desenvolvimento este repositório 
 | Java | 25 |
 | Spring Boot | 4.2.0 |
 | JJWT | 0.13.0 |
-| Bucket4j | 8.22.0 |
+| Bucket4j | 8.23.0 |
 
 <!-- versoes:fim -->
 
