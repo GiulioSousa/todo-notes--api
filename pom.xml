@@ -21,7 +21,7 @@
         <java.version>25</java.version>
         <!-- Unica versao fixada aqui: o JJWT nao esta no gerenciamento do Spring Boot. -->
         <jjwt.version>0.13.0</jjwt.version>
-        <bucket4j.version>8.22.0</bucket4j.version>
+        <bucket4j.version>8.23.0</bucket4j.version>
     </properties>
 
     <dependencies>
